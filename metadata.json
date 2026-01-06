@@ -1,0 +1,7 @@
+{
+  "name": "Win98 style AudioVisualizer",
+  "description": "A Windows 98-style media player with retro audio visualizations for MP3 files",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
